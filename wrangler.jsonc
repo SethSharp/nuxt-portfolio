@@ -1,0 +1,24 @@
+// Cloudflare Worker serving the static site (`nuxt generate`) as static assets.
+// No Worker script and no bindings: every request is answered from
+// .output/public, including _headers.
+//
+// Cloudflare Workers Builds runs `npm run build`, then `npx wrangler deploy`.
+//
+// Not set yet, on purpose:
+// - account_id: Workers Builds supplies it; add it here only for manual
+//   `npm run deploy` from a laptop.
+// - Custom domain: sethsharp.dev, once the zone is on the account. Add it in
+//   the dashboard (Workers & Pages > sethsharp > Settings > Domains & Routes),
+//   or as a "routes" entry here.
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "sethsharp",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": ".output/public",
+    // nuxt generate writes a 404.html for unknown paths.
+    "not_found_handling": "404-page",
+    // Pages are prerendered as /contact/index.html, so /contact redirects to /contact/.
+    "html_handling": "auto-trailing-slash"
+  }
+}
