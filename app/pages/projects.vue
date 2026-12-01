@@ -86,7 +86,7 @@ const projects = [
         v-for="project in projects"
         :key="project.title"
         :ref="reveal"
-        class="group rounded-xl bg-card ring-1 ring-border hover:ring-primary/50 transition overflow-hidden"
+        class="group spotlight rounded-xl bg-card ring-1 ring-border hover:ring-primary/50 transition overflow-hidden"
       >
         <div class="flex flex-col lg:flex-row">
           <div v-if="project.image" class="lg:w-2/5 bg-muted">
