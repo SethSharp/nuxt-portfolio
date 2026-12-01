@@ -41,7 +41,7 @@ const links = computed(() => [
 </script>
 
 <template>
-  <div class="font-sans antialiased bg-background text-foreground min-h-screen isolate">
+  <div class="font-sans antialiased bg-background text-foreground min-h-screen isolate flex flex-col">
     <header class="sticky z-10 top-0 bg-background/80 backdrop-blur-md border-b border-border/50">
       <div class="max-w-5xl mx-auto">
         <NavigationBar :links="links" @open-command="commandOpen = true" />
@@ -50,7 +50,7 @@ const links = computed(() => [
 
     <Circuit />
 
-    <main class="relative">
+    <main class="relative flex-1">
       <div class="max-w-5xl mx-auto px-4 sm:px-6 py-8 sm:py-16">
         <NuxtPage />
       </div>
