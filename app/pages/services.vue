@@ -62,7 +62,7 @@ import { socialLinks } from '@/lib/socials'
               :href="socialLinks.mindweb"
               target="_blank"
               rel="noopener"
-              class="mt-6 inline-flex items-center gap-2 rounded-lg border px-5 py-3 font-mono text-xs uppercase tracking-widest"
+              class="mt-6 inline-flex items-center gap-2 rounded-lg border px-5 py-3 font-mono text-xs uppercase tracking-widest transition hover:border-primary hover:text-primary"
           >
             Visit Mindweb
             <MoveUpRight class="size-4" />
