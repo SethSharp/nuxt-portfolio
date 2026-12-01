@@ -10,7 +10,7 @@ import {
   CommandItem,
   CommandList,
   CommandSeparator,
-} from "@/components/ui/command"
+} from "chassis-ui/command"
 import { socialLinks } from "@/lib/socials"
 
 const router = useRouter()

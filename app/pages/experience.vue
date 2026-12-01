@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Separator } from "@/components/ui/separator"
+import { Separator } from "chassis-ui/separator"
 import { Briefcase, GraduationCap, Code, HardHat } from "lucide-vue-next"
 
 const { reveal } = useScrollReveal()
