@@ -89,7 +89,6 @@ const projects = [
         class="group rounded-xl bg-card ring-1 ring-border hover:ring-primary/50 transition overflow-hidden"
       >
         <div class="flex flex-col lg:flex-row">
-          <!-- Image -->
           <div v-if="project.image" class="lg:w-2/5 bg-muted">
             <img
               :src="project.image"
@@ -98,7 +97,6 @@ const projects = [
             />
           </div>
 
-          <!-- Content -->
           <div class="flex-1 p-6 lg:p-8 space-y-4">
             <div class="flex items-start justify-between gap-4">
               <h2 class="text-xl font-semibold text-foreground">{{ project.title }}</h2>

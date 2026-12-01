@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { Github, Linkedin, Twitter, MapPin } from "lucide-vue-next"
+import { socialLinks } from "@/lib/socials"
 
 const { reveal } = useScrollReveal()
 
@@ -12,19 +13,19 @@ const socials = [
   {
     name: 'GitHub',
     handle: '@SethSharp',
-    href: 'https://github.com/SethSharp',
+    href: socialLinks.github,
     icon: Github,
   },
   {
     name: 'LinkedIn',
     handle: 'Seth Sharp',
-    href: 'https://www.linkedin.com/in/seth-sharp/',
+    href: socialLinks.linkedin,
     icon: Linkedin,
   },
   {
     name: 'X (Twitter)',
     handle: '@seth_sharp_01',
-    href: 'https://x.com/seth_sharp_01',
+    href: socialLinks.x,
     icon: Twitter,
   },
 ]

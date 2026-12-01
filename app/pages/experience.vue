@@ -76,7 +76,6 @@ const roles = [
   <div class="space-y-16">
     <HeadingsPage>Experience</HeadingsPage>
 
-    <!-- Professional Experience -->
     <div class="space-y-16 mt-8">
       <div v-for="role in roles" :key="role.company" :ref="reveal" class="space-y-6">
         <div class="flex items-start gap-4">
@@ -128,7 +127,6 @@ const roles = [
 
     <Separator />
 
-    <!-- Education -->
     <section :ref="reveal" class="space-y-6">
       <div class="flex items-start gap-4">
         <div class="mt-1 p-2 rounded-lg bg-primary/10 text-primary">

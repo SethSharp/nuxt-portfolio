@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { Github, Linkedin, Twitter } from "lucide-vue-next"
+import { socialLinks } from "@/lib/socials"
 </script>
 
 <template>
@@ -10,13 +11,13 @@ import { Github, Linkedin, Twitter } from "lucide-vue-next"
       </p>
 
       <div class="flex items-center gap-4">
-        <a href="https://github.com/SethSharp" target="_blank" class="text-muted-foreground hover:text-foreground transition">
+        <a :href="socialLinks.github" target="_blank" class="text-muted-foreground hover:text-foreground transition">
           <Github class="size-5" />
         </a>
-        <a href="https://www.linkedin.com/in/seth-sharp/" target="_blank" class="text-muted-foreground hover:text-foreground transition">
+        <a :href="socialLinks.linkedin" target="_blank" class="text-muted-foreground hover:text-foreground transition">
           <Linkedin class="size-5" />
         </a>
-        <a href="https://x.com/seth_sharp_01" target="_blank" class="text-muted-foreground hover:text-foreground transition">
+        <a :href="socialLinks.x" target="_blank" class="text-muted-foreground hover:text-foreground transition">
           <Twitter class="size-5" />
         </a>
       </div>
