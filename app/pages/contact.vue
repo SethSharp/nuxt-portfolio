@@ -41,7 +41,7 @@ const socials = [
     </div>
 
     <div :ref="reveal" class="grid sm:grid-cols-2 gap-6 max-w-2xl">
-      <div class="flex items-center gap-4 p-5 rounded-lg bg-card ring-1 ring-border">
+      <div class="flex items-center gap-4 p-5 spotlight rounded-lg bg-card ring-1 ring-border">
         <div class="p-2 rounded-lg bg-primary/10 text-primary">
           <MapPin class="size-5" />
         </div>
@@ -56,7 +56,7 @@ const socials = [
         :key="social.name"
         :href="social.href"
         target="_blank"
-        class="flex items-center gap-4 p-5 rounded-lg bg-card ring-1 ring-border hover:ring-primary/50 transition group"
+        class="flex items-center gap-4 p-5 spotlight rounded-lg bg-card ring-1 ring-border hover:ring-primary/50 transition group"
       >
         <div class="p-2 rounded-lg bg-primary/10 text-primary">
           <component :is="social.icon" class="size-5" />

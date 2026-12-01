@@ -16,7 +16,7 @@ const roles = [
     period: 'June 2026 - Present',
     location: 'Adelaide, SA',
     icon: HardHat,
-    description: 'Software Developer at JACK, contributing to the development of a software management tool for the construction industry. Focused on elevating front-end practices and standards while onboarding into the existing codebase, architecture, and product workflows.',
+    description: 'Software Developer at JACK, building and maintaining a software management tool for the construction industry, with a focus on elevating front-end practices and standards.',
   },
   {
     company: 'Coding Labs',
@@ -135,7 +135,7 @@ const roles = [
         <h2 class="text-xl font-semibold text-foreground">Education</h2>
       </div>
       <div class="ml-14">
-        <div class="p-6 rounded-lg bg-card ring-1 ring-border space-y-2">
+        <div class="p-6 spotlight rounded-lg bg-card ring-1 ring-border space-y-2">
           <h3 class="font-medium text-foreground">Bachelor of Computer Science</h3>
           <p class="text-muted-foreground">Griffith University &middot; 2020 - 2024</p>
           <div class="flex flex-wrap gap-2 pt-2">

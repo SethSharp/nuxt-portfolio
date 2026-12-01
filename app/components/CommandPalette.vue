@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { useMagicKeys } from "@vueuse/core"
-import { Home, Briefcase, FolderOpen, Mail, Github, Linkedin, Sun, Moon } from "lucide-vue-next"
+import { Home, Briefcase, FolderOpen, Mail, Wrench, Zap, Github, Linkedin, Sun, Moon } from "lucide-vue-next"
 import { useDark, useToggle } from "@vueuse/core"
 import {
   CommandDialog,
@@ -18,6 +18,8 @@ const open = inject<Ref<boolean>>('commandOpen', ref(false))
 const isDark = useDark()
 const toggleDark = useToggle(isDark)
 
+const overclocked = useOverclock()
+
 const { Meta_k, Ctrl_k } = useMagicKeys()
 
 watch([Meta_k, Ctrl_k], ([metaK, ctrlK]) => {
@@ -32,6 +34,11 @@ function navigate(path: string) {
 function openExternal(url: string) {
   open.value = false
   window.open(url, '_blank')
+}
+
+function handleOverclock() {
+  open.value = false
+  overclocked.value = !overclocked.value
 }
 
 function handleToggleDark() {
@@ -50,6 +57,10 @@ function handleToggleDark() {
         <CommandItem value="home" @select="navigate('/')">
           <Home class="size-4" />
           <span>Home</span>
+        </CommandItem>
+        <CommandItem value="services" @select="navigate('/services')">
+          <Wrench class="size-4" />
+          <span>Services</span>
         </CommandItem>
         <CommandItem value="experience" @select="navigate('/experience')">
           <Briefcase class="size-4" />
@@ -85,6 +96,10 @@ function handleToggleDark() {
           <Sun v-if="isDark" class="size-4" />
           <Moon v-else class="size-4" />
           <span>{{ isDark ? 'Light mode' : 'Dark mode' }}</span>
+        </CommandItem>
+        <CommandItem value="overclock" @select="handleOverclock">
+          <Zap class="size-4" />
+          <span>{{ overclocked ? 'Cool down the circuit' : 'Overclock the circuit' }}</span>
         </CommandItem>
       </CommandGroup>
     </CommandList>

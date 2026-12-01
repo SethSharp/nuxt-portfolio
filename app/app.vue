@@ -3,6 +3,7 @@ import { useDark } from "@vueuse/core"
 import { useRoute } from "vue-router"
 
 useDark()
+useSpotlight()
 
 const commandOpen = ref(false)
 provide('commandOpen', commandOpen)
@@ -40,7 +41,7 @@ const links = computed(() => [
 </script>
 
 <template>
-  <div class="font-sans antialiased bg-background text-foreground min-h-screen">
+  <div class="font-sans antialiased bg-background text-foreground min-h-screen isolate">
     <header class="sticky z-10 top-0 bg-background/80 backdrop-blur-md border-b border-border/50">
       <div class="max-w-5xl mx-auto">
         <NavigationBar :links="links" @open-command="commandOpen = true" />
@@ -57,6 +58,7 @@ const links = computed(() => [
 
     <MainFooter />
     <CommandPalette />
+    <CursorRing />
   </div>
 </template>
 

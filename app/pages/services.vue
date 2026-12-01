@@ -1,7 +1,6 @@
-<script setup>
+<script setup lang="ts">
 import { MoveUpRight } from 'lucide-vue-next'
-
-const mindwebUrl = 'https://mindweb-au.laravel.cloud'
+import { socialLinks } from '@/lib/socials'
 </script>
 
 <template>
@@ -60,7 +59,7 @@ const mindwebUrl = 'https://mindweb-au.laravel.cloud'
 
         <div class="w-full flex justify-center">
           <a
-              :href="mindwebUrl"
+              :href="socialLinks.mindweb"
               target="_blank"
               rel="noopener"
               class="mt-6 inline-flex items-center gap-2 rounded-lg border px-5 py-3 font-mono text-xs uppercase tracking-widest"

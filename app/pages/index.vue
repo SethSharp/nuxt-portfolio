@@ -7,6 +7,7 @@ import laravelIcon from '~/assets/images/icons/laravel-icon.png'
 import vueIcon from '~/assets/images/icons/vue-icon.png'
 import twIcon from '~/assets/images/icons/tw-icon.png'
 import lwIcon from '~/assets/images/icons/lw-icon.png'
+import dockerIcon from '~/assets/images/icons/docker-icon.svg'
 
 const { reveal } = useScrollReveal()
 
@@ -27,9 +28,10 @@ const tech = [
   { name: 'Vue.js', icon: vueIcon },
   { name: 'Tailwind CSS', icon: twIcon },
   { name: 'Livewire', icon: lwIcon },
+  { name: 'Docker', icon: dockerIcon },
 ]
 
-const foundational = ['Java', 'Spring Boot', 'React', 'Docker', 'Kubernetes']
+const foundational = ['Java', 'Spring Boot', 'React', 'Kubernetes']
 
 const highlights = [
   {
@@ -91,13 +93,13 @@ const highlights = [
           </div>
         </div>
 
-        <div class="shrink-0">
+        <TiltCard class="shrink-0">
           <img
             class="w-48 sm:w-64 rounded-xl ring-2 ring-border shadow-lg"
             src="~/assets/images/profile-picture.png"
             alt="Seth Sharp"
           />
-        </div>
+        </TiltCard>
       </div>
     </section>
 
@@ -145,7 +147,7 @@ const highlights = [
           <div
             v-for="item in tech"
             :key="item.name"
-            class="flex items-center gap-3 px-4 py-3 rounded-lg bg-card ring-1 ring-border hover:ring-primary/50 transition"
+            class="flex items-center gap-3 px-4 py-3 spotlight rounded-lg bg-card ring-1 ring-border hover:ring-primary/50 transition"
           >
             <img :src="item.icon" :alt="item.name" class="size-8" />
             <span class="font-mono text-sm text-foreground">{{ item.name }}</span>
@@ -186,7 +188,7 @@ const highlights = [
         <div
           v-for="highlight in highlights"
           :key="highlight.title"
-          class="p-6 rounded-lg bg-card ring-1 ring-border hover:ring-primary/50 transition space-y-3"
+          class="p-6 spotlight rounded-lg bg-card ring-1 ring-border hover:ring-primary/50 transition space-y-3"
         >
           <span class="text-xs font-mono text-primary">{{ highlight.tag }}</span>
           <h3 class="text-foreground font-medium">{{ highlight.title }}</h3>
