@@ -51,9 +51,7 @@ const links = computed(() => [
 
     <main class="relative">
       <div class="max-w-5xl mx-auto px-4 sm:px-6 py-8 sm:py-16">
-        <NuxtLayout>
-          <NuxtPage />
-        </NuxtLayout>
+        <NuxtPage />
       </div>
     </main>
 
@@ -61,10 +59,6 @@ const links = computed(() => [
     <CommandPalette />
   </div>
 </template>
-
-<style scoped>
-@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
-</style>
 
 <style>
 .page-enter-active,

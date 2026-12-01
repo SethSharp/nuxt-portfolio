@@ -13,7 +13,7 @@ const mindwebUrl = 'https://mindweb-au.laravel.cloud'
 
     <div class="space-y-16">
       <div class="px-8 max-w-3xl">
-        <p class="font-display text-2xl md:text-3xl leading-snug text-paper">
+        <p class="text-2xl md:text-3xl leading-snug">
           Your website, <span class="font-semibold">looked after.</span>
         </p>
       </div>
@@ -29,7 +29,7 @@ const mindwebUrl = 'https://mindweb-au.laravel.cloud'
           you email me and it gets done, fast.
         </p>
         <p class="leading-loose text-muted-foreground">
-          Plans are <span class="text-paper">month to month with no lock-in</span>, your domain stays
+          Plans are month to month with no lock-in, your domain stays
           in your name, and you deal with me directly, not a support queue. Older WordPress, Wix and
           Squarespace sites are rebuilt as fast, simple sites with nothing to keep updating.
         </p>
@@ -39,19 +39,19 @@ const mindwebUrl = 'https://mindweb-au.laravel.cloud'
         <p class="font-mono text-xs uppercase tracking-widest text-muted-foreground mb-4">
           Client note
         </p>
-        <div class="relative border border-dashed border-line/70 p-8 md:p-10 max-w-2xl rounded-lg mx-auto">
-          <blockquote class="font-display text-lg md:text-xl leading-snug text-paper mb-6">
+        <div class="relative border border-dashed p-8 md:p-10 max-w-2xl rounded-lg mx-auto">
+          <blockquote class="text-lg md:text-xl leading-snug mb-6">
             "Working together was straightforward from start to finish - the new site looks great and
             has made a real difference to how customers find us."
           </blockquote>
           <footer class="font-mono text-sm text-muted-foreground">
-            Diane - <span class="text-paper">Framed Just For You</span>
+            Diane - Framed Just For You
           </footer>
         </div>
       </div>
 
-      <div class="px-8 border-t border-line/40 pt-10 text-center">
-        <p class="font-display text-xl md:text-2xl leading-snug text-paper">
+      <div class="px-8 border-t pt-10 text-center">
+        <p class="text-xl md:text-2xl leading-snug">
           Find out how your website is really doing.
         </p>
         <p class="mt-3 leading-loose text-muted-foreground">
@@ -63,7 +63,7 @@ const mindwebUrl = 'https://mindweb-au.laravel.cloud'
               :href="mindwebUrl"
               target="_blank"
               rel="noopener"
-              class="mt-6 inline-flex items-center gap-2 rounded-lg border border-line px-5 py-3 font-mono text-xs uppercase tracking-widest text-paper hover:bg-line/10 hover:border-paper/40 transition-colors"
+              class="mt-6 inline-flex items-center gap-2 rounded-lg border px-5 py-3 font-mono text-xs uppercase tracking-widest"
           >
             Visit Mindweb
             <MoveUpRight class="size-4" />

@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { Github, Linkedin, ExternalLink } from "lucide-vue-next"
 import { Separator } from "@/components/ui/separator"
+import { socialLinks } from "@/lib/socials"
 
 import laravelIcon from '~/assets/images/icons/laravel-icon.png'
 import vueIcon from '~/assets/images/icons/vue-icon.png'
@@ -51,7 +52,6 @@ const highlights = [
 
 <template>
   <div class="space-y-24">
-    <!-- Hero -->
     <section class="pt-8 md:pt-16">
       <div class="flex flex-col md:flex-row items-center gap-12">
         <div class="flex-1 space-y-6">
@@ -73,7 +73,7 @@ const highlights = [
 
           <div class="flex items-center gap-4 pt-2">
             <a
-              href="https://github.com/SethSharp"
+              :href="socialLinks.github"
               target="_blank"
               class="inline-flex items-center gap-2 text-sm font-mono text-muted-foreground hover:text-primary transition"
             >
@@ -81,7 +81,7 @@ const highlights = [
               GitHub
             </a>
             <a
-              href="https://www.linkedin.com/in/seth-sharp/"
+              :href="socialLinks.linkedin"
               target="_blank"
               class="inline-flex items-center gap-2 text-sm font-mono text-muted-foreground hover:text-primary transition"
             >
@@ -103,7 +103,6 @@ const highlights = [
 
     <Separator />
 
-    <!-- About -->
     <section :ref="reveal" class="space-y-6">
       <HeadingsSecondary>About</HeadingsSecondary>
       <div class="grid md:grid-cols-3 gap-8">
@@ -135,7 +134,6 @@ const highlights = [
 
     <Separator />
 
-    <!-- Tech Stack -->
     <section :ref="reveal" class="space-y-8">
       <HeadingsSecondary>Stack</HeadingsSecondary>
 
@@ -173,7 +171,6 @@ const highlights = [
 
     <Separator />
 
-    <!-- Highlights -->
     <section :ref="reveal" class="space-y-6">
       <div class="flex items-center justify-between">
         <HeadingsSecondary>Highlights</HeadingsSecondary>

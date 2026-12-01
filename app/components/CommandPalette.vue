@@ -11,6 +11,7 @@ import {
   CommandList,
   CommandSeparator,
 } from "@/components/ui/command"
+import { socialLinks } from "@/lib/socials"
 
 const router = useRouter()
 const open = inject<Ref<boolean>>('commandOpen', ref(false))
@@ -67,11 +68,11 @@ function handleToggleDark() {
       <CommandSeparator />
 
       <CommandGroup heading="Links">
-        <CommandItem value="github" @select="openExternal('https://github.com/SethSharp')">
+        <CommandItem value="github" @select="openExternal(socialLinks.github)">
           <Github class="size-4" />
           <span>GitHub</span>
         </CommandItem>
-        <CommandItem value="linkedin" @select="openExternal('https://www.linkedin.com/in/seth-sharp/')">
+        <CommandItem value="linkedin" @select="openExternal(socialLinks.linkedin)">
           <Linkedin class="size-4" />
           <span>LinkedIn</span>
         </CommandItem>
