@@ -1,5 +1,19 @@
 @import "tailwindcss";
-@import "tw-animate-css";
-@import "styles.css";
+@import "chassis-ui/style.css";
 
 @config "../../../tailwind.config.js";
+
+:root {
+  --primary: oklch(62.42% 0.1695 149.09);
+  --primary-foreground: oklch(97.69% 0.0011 17.18);
+}
+
+.dark {
+  --card: oklch(0.145 0 0);
+  --popover: oklch(0.145 0 0);
+  --primary: oklch(80.03% 0.1821 151.71);
+  --primary-foreground: oklch(20.82% 0.0385 155.32);
+  --border: oklch(0.269 0 0);
+  --input: oklch(0.269 0 0);
+  --ring: oklch(0.439 0 0);
+}

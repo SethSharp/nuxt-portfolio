@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { Github, Linkedin, ExternalLink } from "lucide-vue-next"
-import { Separator } from "@/components/ui/separator"
+import { Separator } from "chassis-ui/separator"
 import { socialLinks } from "@/lib/socials"
 
 import laravelIcon from '~/assets/images/icons/laravel-icon.png'

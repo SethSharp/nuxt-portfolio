@@ -2,15 +2,6 @@ import tailwindcss from '@tailwindcss/vite'
 
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
-  modules: ['shadcn-nuxt'],
-
-  shadcn: {
-    // Prefix for all the imported components
-    prefix: '',
-    // Directory that the components live in
-    componentDir: '@/components/ui'
-  },
-
   css: ['~/assets/css/main.css'],
 
   vite: {
